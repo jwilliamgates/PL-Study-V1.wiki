@@ -11,5 +11,6 @@ This repo was created:
 
 [My first Repo](https://github.com/jwilliamgates/PL-Study-V1)
 
+[Emoji Cheat Sheet](https://github.com/jwilliamgates/emoji-cheat-sheet)
 
 
